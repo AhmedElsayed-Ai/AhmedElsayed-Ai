@@ -1,14 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Ahmed Elsayed — IT Infrastructure and Cybersecurity</title><desc id="desc">Professional portfolio. Application support, systems administration and technical troubleshooting.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1629"/><stop offset="1" stop-color="#112f41"/></linearGradient><linearGradient id="accent"><stop stop-color="#44d8df"/><stop offset="1" stop-color="#71a7ff"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bc6ed" stroke-opacity=".065"/></pattern></defs>
-<rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#bg)" stroke="#345368"/><rect x="2" y="2" width="1196" height="336" rx="21" fill="url(#grid)"/>
-<g fill="none" stroke="#49d8df" stroke-opacity=".25" stroke-width="1.5"><path d="M0 55h34l37 37h86M0 286h73l31-31h63M1200 34h-97l-37 37H985M1200 300h-90l-45-45h-80M1200 110h-34l-25 25h-60M0 153h24l20 20h28"/><circle cx="157" cy="92" r="4"/><circle cx="167" cy="255" r="4"/><circle cx="985" cy="71" r="4"/><circle cx="985" cy="255" r="4"/></g>
-<rect x="74" y="47" width="1052" height="3" rx="1.5" fill="url(#accent)" opacity=".85"/>
-<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-<text x="600" y="91" fill="#78e1e5" font-size="19" font-weight="bold" letter-spacing="5">PROFESSIONAL IT PORTFOLIO</text>
-<text x="600" y="171" fill="#f5f8ff" font-size="70" font-weight="bold" letter-spacing="2">AHMED ELSAYED</text>
-<text x="600" y="218" fill="#d8e7f4" font-size="27">IT Infrastructure  /  Cybersecurity  /  Application Support</text>
-<path d="M430 243H770" stroke="#65d7df" stroke-opacity=".6"/>
-<text x="600" y="275" fill="#86dbe4" font-size="19" font-weight="bold" letter-spacing="2">BUILD  ·  SECURE  ·  TROUBLESHOOT  ·  VALIDATE</text>
-<text x="600" y="307" fill="#a6bbcd" font-size="17">Toronto, Ontario, Canada</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="238" viewBox="0 0 1200 238" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Elsayed — IT Infrastructure and Application Support</title><desc id="desc">Technical troubleshooting, systems administration and cybersecurity portfolio, Toronto, Canada.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1629"/><stop offset="1" stop-color="#112f41"/></linearGradient><linearGradient id="a"><stop stop-color="#44d8df"/><stop offset="1" stop-color="#71a7ff"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bc6ed" stroke-opacity=".065"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="236" rx="18" fill="url(#bg)" stroke="#345368"/><rect x="2" y="2" width="1196" height="234" rx="17" fill="url(#grid)"/>
+<rect x="54" y="40" width="5" height="158" rx="2.5" fill="url(#a)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="80" y="64" font-size="17" font-weight="bold" letter-spacing="3" fill="#78e1e5">TECHNICAL PORTFOLIO</text><text x="78" y="120" font-size="53" font-weight="bold" fill="#f5f8ff">AHMED ELSAYED</text><text x="80" y="160" font-size="25" fill="#d8e7f4">Application Support · IT Infrastructure · Cybersecurity</text><text x="80" y="194" font-size="16" fill="#a6bbcd">Toronto, Ontario, Canada</text></g>
+<g transform="translate(1015 118)" fill="none" stroke="#75dce4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle r="70" stroke="#345368"/><circle r="51" stroke="#4d7587" stroke-dasharray="3 8"/><rect x="-27" y="-29" width="54" height="20" rx="4"/><rect x="-27" y="-2" width="54" height="20" rx="4"/><path d="M-19 -19h2m-2 27h2M0 18v23m-35 0h70m-35 0v9m70-9v9M0 41v9"/><circle cx="-35" cy="52" r="3" fill="#75dce4"/><circle cy="52" r="3" fill="#75dce4"/><circle cx="35" cy="52" r="3" fill="#75dce4"/></g>
+</svg>
