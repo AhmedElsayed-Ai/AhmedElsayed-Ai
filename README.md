@@ -19,7 +19,7 @@
 
 ## Portfolio at a glance
 
-![Portfolio evidence: 8 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+![Portfolio evidence: 9 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
@@ -63,7 +63,7 @@ flowchart TD
 
 ## Featured technical projects
 
-Eight documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+Nine documented academic and personal lab case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
 
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
@@ -199,6 +199,20 @@ An academic case study based on a March 12, 2026 memo. It applies a simplified c
 **Portfolio extension:** a visual risk matrix, structured CSV, Python scoring utility and proposed treatment and validation plan. No control implementation or actual risk reduction is claimed.
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment)** · [Risk matrix](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment/blob/main/assets/risk-matrix.svg) · [Risk treatment plan](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment/blob/main/docs/risk-treatment-and-validation.md)
+
+---
+
+### 09 — Self-Hosted AI Infrastructure | Linux Application Support
+
+[![Self-hosted AI infrastructure — Ollama and Open WebUI](./assets/project-local-ai.svg)](https://github.com/AhmedElsayed-Ai/Self-Hosted-AI-Infrastructure-Lab)
+
+**Kali Linux · systemd · Ollama · Open WebUI · Local LLMs · HTTP API · Bash**
+
+Personal lab documenting historically reported Ollama installation and Qwen2.5-Coder 7B execution, with user-confirmed Open WebUI installation and connection. The UI runtime and end-to-end response evidence are outstanding.
+
+**Troubleshooting focus:** CPU-only inference warning, GPU detection, Linux service state, model availability, API connectivity and resource monitoring. GPU remediation is not claimed; the upstream source is not republished or attributed to Ahmed.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Self-Hosted-AI-Infrastructure-Lab)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Self-Hosted-AI-Infrastructure-Lab/blob/main/docs/troubleshooting-runbook.md) · [Evidence and scope](https://github.com/AhmedElsayed-Ai/Self-Hosted-AI-Infrastructure-Lab/blob/main/docs/evidence-and-scope.md)
 
 ## About me
 
