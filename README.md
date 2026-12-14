@@ -21,7 +21,9 @@
 
 ![Portfolio evidence: 9 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
-These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
+These figures describe documented academic and personal lab work. The autumn Wazuh case study overlaps with the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
+
+**[Portfolio evidence guide — languages, original artifacts and validation status](docs/portfolio-evidence-guide.md)**
 
 ## Technical troubleshooting & problem solving
 
@@ -80,7 +82,7 @@ An academic database administration lab covering multiple instances, database av
 | Recovery & availability | Backup and restore workflows, replication and synchronized mirroring observations |
 | Monitoring | 21 configured SQL Agent alerts and three performance report exports |
 
-The project includes original execution screenshots, SQL scripts, an architecture diagram and technical documentation. Backup/recovery script outcomes and scheduled job execution are qualified in the project evidence.
+The project includes original execution screenshots, SQL scripts, an architecture diagram and technical documentation, with an indexed PDF/PNG evidence library. Backup/recovery script outcomes and scheduled job execution are qualified in the project evidence.
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab)** · [View recovery script](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab/blob/main/scripts/database-restore-test.sql)
 
@@ -126,7 +128,7 @@ A focused case study from the enterprise cybersecurity project, covering monitor
 | Endpoint health | Two Windows agents observed Active |
 | Security validation | Enrollment port closed while agent transport remained available; 13 → 9 non-log findings |
 
-Historical event-data recovery, continuous alert ingestion and production SOC incident response are not claimed. This case study demonstrates evidence-based service troubleshooting and endpoint connectivity verification.
+An earlier March 2026 Wazuh exercise is documented separately with 482 CIS checks and FIM inventory. Historical event-data recovery, continuous alert ingestion and production SOC incident response are not claimed. This case study demonstrates evidence-based service troubleshooting and endpoint connectivity verification.
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)** · [Recovery and hardening case study](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/docs/technical-case-study.md)
 
@@ -237,7 +239,7 @@ I approach technical work as a lifecycle: understand the system, establish a bas
 | Virtualization | VMware, Hyper-V, VirtualBox |
 | Security assessment | Greenbone/OpenVAS, Nmap, Nikto, Lynis, testssl.sh, vulnerability triage and retesting |
 | Monitoring | Wazuh, Zeek, endpoint agent administration and service health checks |
-| Scripting | PowerShell, Bash, T-SQL, Linux configuration and systemd |
+| Scripting and technical formats | PowerShell, Bash, T-SQL, Cisco IOS CLI, Linux configuration and systemd; Python and JavaScript review utilities |
 | IT service support | First-level troubleshooting, incident documentation, escalation, prioritization and communication |
 
 ## Professional experience
