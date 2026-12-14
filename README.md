@@ -1,106 +1,156 @@
-# Hi, I'm Ahmed Elsayed
+<p align="center">
+  <img src="./assets/portfolio-banner.svg" alt="Ahmed Elsayed — IT Infrastructure, Cybersecurity and Application Support" width="100%">
+</p>
 
-**IT Infrastructure & Cybersecurity | Application Support | Technical Troubleshooting**
+<p align="center">
+  <strong>Operations leadership meets hands-on IT infrastructure.</strong><br>
+  Theatre Manager at Cineplex Entertainment · IT Infrastructure, Cloud & Cybersecurity student at triOS College
+</p>
 
-Toronto, Ontario, Canada
+<p align="center">
+  <a href="#featured-technical-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#technical-toolkit">Technical Skills</a> &nbsp;·&nbsp;
+  <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#education--professional-development">Education</a>
+</p>
 
 ---
+
+## Portfolio at a glance
+
+![Portfolio evidence: 3 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+
+These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
 ## About me
 
 I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
 
-I combine a background in cinema operations, team leadership and customer service with hands-on technical training in Windows and Linux administration, database infrastructure, networking and security. In my current role, I support business-critical cinema systems, troubleshoot first-level technical issues and coordinate incident escalation with technical support teams.
+My background in cinema operations, customer service and team leadership has taught me to prioritize business-critical incidents, communicate clearly under pressure and coordinate technical escalations. My academic projects build on that experience through hands-on Windows and Linux administration, database infrastructure, networking and security.
 
-My portfolio focuses on practical problem-solving: understanding system dependencies, diagnosing issues, implementing changes, validating results and documenting what worked and what still needs attention.
+I approach technical work as a lifecycle: understand the system, establish a baseline, diagnose the issue, implement a controlled change, verify the outcome and document the remaining risks.
 
-I am interested in opportunities in **IT Support, Application Support, IT Infrastructure, Junior Systems Administration and Cybersecurity Support**.
+**Career focus:** IT Support · Application Support · IT Infrastructure · Junior Systems Administration · Cybersecurity Support.
 
-## Featured projects
+## Featured technical projects
 
-### [SQL Server 2025 — Database Administration & Monitoring Lab](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab)
+### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
 **Windows Server 2025 · SQL Server 2025 · SSMS · T-SQL · SQL Server Agent**
 
-- Configured two SQL Server instances, database storage, indexes, access permissions and maintenance plans.
-- Worked on full and transaction log backup and recovery workflows, replication, mirroring and database integrity.
-- Configured 21 SQL Server Agent alerts and collected database performance reports.
-- Published SQL scripts, five original screenshots, three original PDF reports and an architecture diagram.
+An academic database administration lab covering multiple instances, database availability, security, maintenance and performance monitoring.
 
-[Project documentation and execution evidence](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab#readme)
+| Objective | Documented work |
+| --- | --- |
+| Infrastructure | Two configured SQL Server instances; separate database and log storage |
+| Database security | Logins, permissions, indexes and database-level DDL controls |
+| Recovery & availability | Backup and restore workflows, replication and synchronized mirroring observations |
+| Monitoring | 21 configured SQL Agent alerts and three performance report exports |
 
-### [Enterprise Cybersecurity — Assessment & Remediation Lab](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab)
+The project includes original execution screenshots, SQL scripts, an architecture diagram and technical documentation. Backup/recovery script outcomes and scheduled job execution are qualified in the project evidence.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab)** · [View recovery script](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab/blob/main/scripts/database-restore-test.sql)
+
+---
+
+### 02 — Enterprise Cybersecurity | Vulnerability Assessment & Remediation
 
 **VMware · Windows Server · Fedora · Ubuntu · Kali Linux · OpenVAS · Nmap · Zeek**
 
-- Built a five-VM academic lab with four assessment targets and a Kali assessment workstation.
-- Performed baseline vulnerability assessment, host-specific security hardening and follow-up validation.
-- Recorded a change from 23 to 13 non-informational scanner findings (43.5% fewer findings, not a measured reduction in overall security risk).
-- Completed 262 Lynis checks and supplementary web and TLS assessments.
-- Published eight before/after PDF reports, original screenshots, configuration excerpts and detailed implementation documentation.
+An authorized five-VM academic lab investigating four target systems, applying defensive changes and independently validating selected results.
 
-[Full project lifecycle, findings and remediation](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab#readme)
+| Objective | Documented work |
+| --- | --- |
+| Environment | Four target VMs and a Kali assessment workstation |
+| Assessment | Eight before/after OpenVAS report exports; web, host and TLS audits |
+| Hardening | Windows endpoint controls, Apache, SSH, firewall and Wazuh enrollment |
+| Results | 23 → 13 non-informational scanner findings; 262 Lynis checks |
 
-### [Wazuh SIEM — Endpoint Monitoring & Service Recovery Lab](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)
+The approximately 43.5% decrease refers to scanner finding counts, not measured risk reduction. The project documents unresolved findings and distinguishes vulnerability observations from successful exploitation.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab)** · [Technical implementation](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/docs/technical-implementation.md)
+
+---
+
+### 03 — Wazuh SIEM | Endpoint Monitoring & Service Recovery
 
 **Wazuh · Ubuntu · Windows Endpoint Agents · Linux Administration · OpenVAS**
 
-- Investigated Wazuh manager, indexer, dashboard and Filebeat service dependencies.
-- Troubleshot index corruption and dashboard availability issues while preserving previous index data for possible recovery.
-- Verified two active Windows endpoint agents and reduced unnecessary enrollment exposure while retaining agent connectivity.
-- Compared baseline and retest scanner results, with non-informational findings changing from 13 to 9.
-- Documented the troubleshooting sequence, service checks, configuration excerpts and limitations.
+A focused case study from the enterprise cybersecurity project, covering monitoring infrastructure, service dependencies, recovery and security hardening.
 
-[Detailed monitoring and troubleshooting case study](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab#readme)
-
-*The Wazuh case study is a focused workstream of the enterprise cybersecurity lab, not a separate independent deployment.*
-
-## Technical skills
-
-| Area | Technologies and practical learning |
+| Objective | Documented work |
 | --- | --- |
-| Operating systems | Windows 10/11, Windows Server 2022/2025, Ubuntu, Fedora, Kali Linux |
-| Database administration | Microsoft SQL Server, SSMS, T-SQL, SQL Server Agent, backup and recovery, performance monitoring |
-| Identity and endpoint administration | Active Directory, Group Policy, Microsoft 365, Intune and Defender fundamentals |
+| Infrastructure | Manager, indexer, dashboard and Filebeat |
+| Troubleshooting | Investigated index corruption and dashboard availability; preserved previous index data |
+| Endpoint health | Two Windows agents observed Active |
+| Security validation | Enrollment port closed while agent transport remained available; 13 → 9 non-log findings |
+
+Historical event-data recovery, continuous alert ingestion and production SOC incident response are not claimed. This case study demonstrates evidence-based service troubleshooting and endpoint connectivity verification.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)** · [Recovery and hardening case study](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/docs/technical-case-study.md)
+
+## Technical toolkit
+
+![Technical toolkit: Windows Server, Linux, SQL Server, Active Directory, PowerShell, Bash, VMware, Wazuh, Zeek, OpenVAS, Nmap and Microsoft 365](./assets/technology-stack.svg)
+
+| Domain | Technologies & practical learning |
+| --- | --- |
+| Systems administration | Windows 10/11, Windows Server 2022/2025, Ubuntu, Fedora, Kali Linux |
+| Database administration | SQL Server, SSMS, T-SQL, SQL Server Agent, backup and recovery, performance monitoring |
+| Identity & endpoints | Active Directory, Group Policy, Microsoft 365, Intune and Defender fundamentals |
 | Networking | TCP/IP, IPv4 subnetting, DNS, DHCP, SSH, HTTP/S, SMB, WinRM, network troubleshooting |
 | Virtualization | VMware, Hyper-V, VirtualBox |
 | Security assessment | Greenbone/OpenVAS, Nmap, Nikto, Lynis, testssl.sh, vulnerability triage and retesting |
-| Security monitoring | Wazuh, Zeek, endpoint agent administration and service health checks |
-| Scripting and administration | PowerShell, Bash, T-SQL, Linux configuration and systemd |
+| Monitoring | Wazuh, Zeek, endpoint agent administration and service health checks |
+| Scripting | PowerShell, Bash, T-SQL, Linux configuration and systemd |
 | IT service support | First-level troubleshooting, incident documentation, escalation, prioritization and communication |
 
-The project repositories distinguish documented execution, reconstructed verification aids and recommended future work.
+## How I approach technical problems
+
+```mermaid
+flowchart LR
+    A["Inventory & baseline"] --> B["Diagnose"]
+    B --> C["Implement controlled change"]
+    C --> D["Verify & retest"]
+    D --> E["Document results"]
+    E --> F["Track remaining work"]
+```
+
+This approach connects my operational management experience with my technical project work: understand the impact, investigate dependencies, protect existing data, communicate progress and validate the outcome before calling a problem resolved.
 
 ## Professional experience
 
 **Theatre Manager — Cineplex Entertainment | Ontario, Canada | 2024–Present**
 
-- First-level operational troubleshooting of digital cinema, ticketing, POS and related workplace technology.
+- First-level operational troubleshooting of digital cinema, ticketing, POS and workplace technology.
 - Coordination with IT support and service vendors to restore business operations.
 - Operational CCTV use, incident reporting, safety procedures and team leadership.
 
-**Previous experience:** cinema operations and hospitality management, including VOX Cinemas, with a strong foundation in customer service and operational problem-solving.
+**Previous experience:** cinema operations and hospitality management, including VOX Cinemas, with a background in customer service, team supervision and operational problem-solving.
 
-## Education and professional development
+## Education & professional development
 
 - **triOS College** — Information Technology Professional Diploma (Infrastructure, Cloud & Cybersecurity), in progress.
 - **Bachelor's degree** — Business Administration, Marketing.
-- Microsoft learning: Security Essentials, Enterprise Mobility + Security, Microsoft Defender for Endpoint and Microsoft Intune.
-- Preparing for CompTIA A+.
+- **Microsoft learning:** Security Essentials, Enterprise Mobility + Security, Defender for Endpoint and Intune.
+- **Certification preparation:** CompTIA A+.
 
-## Currently learning
+## Learning roadmap
 
-- Enterprise application support and database-dependent system troubleshooting.
-- Windows infrastructure and endpoint administration.
-- Security monitoring, incident investigation and defensive automation.
-- Genetec Security Center and physical security application concepts are planned learning objectives; no hands-on Genetec experience is claimed yet.
+| Focus | Status |
+| --- | --- |
+| Windows Server / Active Directory | Further academic project documentation planned |
+| IT Help Desk & Network Infrastructure | Further academic project documentation planned |
+| Genetec Security Center | Planned independent learning; no hands-on experience claimed |
+| PowerShell automation, cloud and endpoint administration | Ongoing professional development |
 
 ## Portfolio standards
 
-All published projects are academic labs or explicitly identified learning work. They use student-controlled systems and simulated training data. Evidence includes architecture diagrams, original reports, screenshots, technical documentation and selected scripts. Results are reported with their scope and limitations; production experience is not implied by lab work.
+My public projects use student-controlled lab environments and simulated training data where applicable. Each case study distinguishes documented execution, reconstructed verification aids and recommendations. Reports, screenshots, configuration excerpts and scripts are provided with evidence limitations rather than inflated claims of production experience.
 
 ---
 
-**Thank you for visiting my portfolio.**
-
-[Browse all repositories](https://github.com/AhmedElsayed-Ai?tab=repositories)
+<p align="center">
+  <strong>Build with purpose. Troubleshoot with evidence. Document with clarity.</strong><br><br>
+  <a href="https://github.com/AhmedElsayed-Ai?tab=repositories">Browse all repositories</a>
+</p>
