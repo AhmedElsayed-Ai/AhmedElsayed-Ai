@@ -22,19 +22,13 @@
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
-## About me
-
-I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
-
-My background in cinema operations, customer service and team leadership has taught me to prioritize business-critical incidents, communicate clearly under pressure and coordinate technical escalations. My academic projects build on that experience through hands-on Windows and Linux administration, database infrastructure, networking and security.
-
-I approach technical work as a lifecycle: understand the system, establish a baseline, diagnose the issue, implement a controlled change, verify the outcome and document the remaining risks.
-
-**Career focus:** IT Support · Application Support · IT Infrastructure · Junior Systems Administration · Cybersecurity Support.
-
 ## Featured technical projects
 
+Three documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
+
+[![SQL Server 2025 — two SQL instances, 21 configured SQL Agent alerts](./assets/project-sql.svg)](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab)
 
 **Windows Server 2025 · SQL Server 2025 · SSMS · T-SQL · SQL Server Agent**
 
@@ -51,9 +45,13 @@ The project includes original execution screenshots, SQL scripts, an architectur
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab)** · [View recovery script](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab/blob/main/scripts/database-restore-test.sql)
 
+**Execution evidence:** [Original maintenance-plan screenshot](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab/blob/main/screenshots/01-index-maintenance.png)
+
 ---
 
 ### 02 — Enterprise Cybersecurity | Vulnerability Assessment & Remediation
+
+[![Enterprise Cybersecurity — 23 to 13 non-informational scanner findings, eight PDF reports](./assets/project-cyber.svg)](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab)
 
 **VMware · Windows Server · Fedora · Ubuntu · Kali Linux · OpenVAS · Nmap · Zeek**
 
@@ -70,9 +68,13 @@ The approximately 43.5% decrease refers to scanner finding counts, not measured 
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab)** · [Technical implementation](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/docs/technical-implementation.md)
 
+**Execution evidence:** [Fedora retest report (PDF)](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/reports/Fedora_44_AFTER_OpenVAS.pdf)
+
 ---
 
 ### 03 — Wazuh SIEM | Endpoint Monitoring & Service Recovery
+
+[![Wazuh SIEM — two Windows agents observed active, 13 to 9 scanner findings](./assets/project-wazuh.svg)](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)
 
 **Wazuh · Ubuntu · Windows Endpoint Agents · Linux Administration · OpenVAS**
 
@@ -88,6 +90,16 @@ A focused case study from the enterprise cybersecurity project, covering monitor
 Historical event-data recovery, continuous alert ingestion and production SOC incident response are not claimed. This case study demonstrates evidence-based service troubleshooting and endpoint connectivity verification.
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)** · [Recovery and hardening case study](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/docs/technical-case-study.md)
+
+## About me
+
+I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
+
+My background in cinema operations, customer service and team leadership has taught me to prioritize business-critical incidents, communicate clearly under pressure and coordinate technical escalations. My academic projects build on that experience through hands-on Windows and Linux administration, database infrastructure, networking and security.
+
+I approach technical work as a lifecycle: understand the system, establish a baseline, diagnose the issue, implement a controlled change, verify the outcome and document the remaining risks.
+
+**Career focus:** IT Support · Application Support · IT Infrastructure · Junior Systems Administration · Cybersecurity Support.
 
 ## Technical toolkit
 
@@ -147,6 +159,8 @@ This approach connects my operational management experience with my technical pr
 ## Portfolio standards
 
 My public projects use student-controlled lab environments and simulated training data where applicable. Each case study distinguishes documented execution, reconstructed verification aids and recommendations. Reports, screenshots, configuration excerpts and scripts are provided with evidence limitations rather than inflated claims of production experience.
+
+**Execution evidence:** [Original agent connectivity screenshot](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/screenshots/wazuh_enrollment_closed_and_agents_active.png)
 
 ---
 
