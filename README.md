@@ -19,7 +19,7 @@
 
 ## Portfolio at a glance
 
-![Portfolio evidence: 6 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+![Portfolio evidence: 7 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
@@ -43,6 +43,8 @@ The following cases demonstrate troubleshooting in academic lab environments. My
 
 **Network troubleshooting:** [Cisco case study](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab) reviews original configurations and analyzes ACL direction, OSPF and VLAN forwarding paths with explicit validation limits.
 
+**Wireless troubleshooting:** [Enterprise wireless design](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design) includes proposed diagnostic and acceptance procedures for RADIUS, DHCP, RF coverage, roaming, QoS and guest access. These are design-stage scenarios, not executed support incidents.
+
 **Database troubleshooting and recovery practice:** the SQL Server lab includes service and performance monitoring, backup/restore test scripts, integrity checks and alert configuration. The available evidence establishes the configuration and scripts, not successful execution of every recovery or alert scenario.
 
 ### Troubleshooting workflow
@@ -61,7 +63,7 @@ flowchart TD
 
 ## Featured technical projects
 
-Six documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+Seven documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
 
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
@@ -169,6 +171,20 @@ Three academic simulations covering six router instances, six switch instances, 
 **Troubleshooting focus:** route and neighbor verification, VLAN and trunk diagnostics, ACL direction and destination analysis. Two ACL placement concerns are documented as configuration-path inferences requiring packet tests, not completed fixes.
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab/blob/main/docs/troubleshooting-runbook.md) · [Source inventory](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab/blob/main/docs/source-inventory.md)
+
+---
+
+### 07 — Enterprise Wireless Infrastructure | Wi-Fi 6E Design
+
+[![Enterprise wireless design — 13 active APs and one spare; CAD 8,362 estimated budget](./assets/project-wireless-design.svg)](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design)
+
+**Wi-Fi 6E · WPA3-Enterprise · 802.1X · RADIUS/NPS · VLANs · PoE · RF Planning · VoWi-Fi**
+
+An academic campus network change proposal based on requirements for 500 PCs, 75 voice handsets and additional BYOD and guest connectivity. The design compares three vendors, proposes 13 active APs plus one spare, defines five VLANs and estimates a CAD 8,362 budget including HST using September 2026 planning figures.
+
+**Troubleshooting focus:** enterprise authentication, client addressing, wireless interference, roaming and voice quality, guest isolation, AP power and availability. The runbook is a proposed validation plan; no installation, survey results or realized savings are claimed.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design)** · [Troubleshooting and acceptance plan](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design/blob/main/docs/troubleshooting-and-acceptance.md) · [Budget estimate](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design/blob/main/evidence/budget-estimate-cad.csv)
 
 ## About me
 
