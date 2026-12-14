@@ -41,7 +41,7 @@ The following cases demonstrate troubleshooting in academic lab environments. My
 
 **Windows infrastructure troubleshooting:** [Windows Server case study](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab) documents WINS communication failures and gaps in WSUS synchronization evidence, with a proposed diagnostic runbook; resolution is not claimed.
 
-**Endpoint support:** [Windows endpoint case study](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support) documents applied user/computer policies, access controls and disabled DC firewall profiles, with seven proposed diagnostic scenarios and acceptance tests.
+**Endpoint support:** [Windows endpoint case study](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support) documents applied user/computer policies, access controls and disabled DC firewall profiles. [Original GPO validation evidence](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/group-policy-validation.md) traces configuration, OU linkage, RSoP and the workstation restriction dialog; seven additional diagnostic scenarios are proposed.
 
 **Network troubleshooting:** [Cisco case study](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab) reviews original configurations and analyzes ACL direction, OSPF and VLAN forwarding paths with explicit validation limits.
 
@@ -109,7 +109,7 @@ The approximately 43.5% decrease refers to scanner finding counts, not measured 
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab)** · [Technical implementation](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/docs/technical-implementation.md)
 
-**Execution evidence:** [Fedora retest report (PDF)](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/reports/Fedora_44_AFTER_OpenVAS.pdf)
+**Execution evidence:** [Fedora retest report (PDF)](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/reports/Fedora_44_AFTER_OpenVAS.pdf) · [Independent validation matrix](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/docs/independent-validation.md)
 
 ---
 
@@ -132,7 +132,7 @@ An earlier March 2026 Wazuh exercise is documented separately with 482 CIS check
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)** · [Recovery and hardening case study](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/docs/technical-case-study.md)
 
-**Execution evidence:** [Original agent connectivity screenshot](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/screenshots/wazuh_enrollment_closed_and_agents_active.png)
+**Execution evidence:** [Original agent connectivity screenshot](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/screenshots/wazuh_enrollment_closed_and_agents_active.png) · [Layered service acceptance](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/docs/service-acceptance.md)
 
 ### 04 — Enterprise Windows Server | Active Directory & IT Operations
 
@@ -157,6 +157,8 @@ An integrated two-server academic infrastructure lab covering identity, network 
 A May 2026 domain controller and workstation lab. Original reports document applied user/computer policies, Marketing Lockdown, share and NTFS permissions, an EFS-encrypted file, one restore point, 625 firewall rule records and a WS-Management identity response.
 
 **Troubleshooting focus:** DNS and domain policy, effective permissions, disabled DC firewall profiles, remote management, recovery readiness and PXE deployment. Seven diagnostic scenarios are proposed from observed evidence, not resolved ticket claims.
+
+**Execution evidence:** [GPO configuration, linkage and workstation restriction](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/group-policy-validation.md)
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/troubleshooting-runbook.md) · [Evidence inventory](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/evidence-inventory.md)
 
