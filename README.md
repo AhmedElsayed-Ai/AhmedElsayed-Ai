@@ -19,7 +19,7 @@
 
 ## Portfolio at a glance
 
-![Portfolio evidence: 5 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+![Portfolio evidence: 6 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
@@ -41,6 +41,8 @@ The following cases demonstrate troubleshooting in academic lab environments. My
 
 **Endpoint support:** [Windows endpoint case study](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support) documents applied user/computer policies, access controls and disabled DC firewall profiles, with seven proposed diagnostic scenarios and acceptance tests.
 
+**Network troubleshooting:** [Cisco case study](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab) reviews original configurations and analyzes ACL direction, OSPF and VLAN forwarding paths with explicit validation limits.
+
 **Database troubleshooting and recovery practice:** the SQL Server lab includes service and performance monitoring, backup/restore test scripts, integrity checks and alert configuration. The available evidence establishes the configuration and scripts, not successful execution of every recovery or alert scenario.
 
 ### Troubleshooting workflow
@@ -59,7 +61,7 @@ flowchart TD
 
 ## Featured technical projects
 
-Five documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+Six documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
 
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
@@ -154,6 +156,20 @@ A May 2026 domain controller and workstation lab. Original reports document appl
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/troubleshooting-runbook.md) · [Evidence inventory](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/evidence-inventory.md)
 
+---
+
+### 06 — Cisco Network Infrastructure | Routing, Switching & Security
+
+[![Cisco Network Infrastructure — three simulations and six router instances](./assets/project-cisco-network.svg)](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab)
+
+**Cisco IOS · Packet Tracer · IPv4 · Static Routing · OSPF · 802.1Q · VLANs · Extended ACLs**
+
+Three academic simulations covering six router instances, six switch instances, ten endpoints and nineteen data links across separate topologies. Original saved configurations document static routes, OSPF area 0, VLAN trunks, router subinterfaces and three extended ACLs.
+
+**Troubleshooting focus:** route and neighbor verification, VLAN and trunk diagnostics, ACL direction and destination analysis. Two ACL placement concerns are documented as configuration-path inferences requiring packet tests, not completed fixes.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab/blob/main/docs/troubleshooting-runbook.md) · [Source inventory](https://github.com/AhmedElsayed-Ai/Cisco-Network-Infrastructure-Lab/blob/main/docs/source-inventory.md)
+
 ## About me
 
 I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
@@ -203,7 +219,7 @@ I approach technical work as a lifecycle: understand the system, establish a bas
 | --- | --- |
 | Windows Server / Active Directory | Published academic infrastructure case study; live validation remains outstanding |
 | IT Help Desk | Published endpoint administration case study; live acceptance tests outstanding |
-| Network Infrastructure | Further academic project documentation planned |
+| Network Infrastructure | Published Cisco simulation case study; live packet verification outstanding |
 | Genetec Security Center | Planned independent learning; no hands-on experience claimed |
 | PowerShell automation, cloud and endpoint administration | Ongoing professional development |
 
