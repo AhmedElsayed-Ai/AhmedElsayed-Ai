@@ -6,6 +6,8 @@
   <a href="#technical-troubleshooting">Troubleshooting</a> · <a href="#featured-projects">Featured projects</a> · <a href="#technical-skills">Technical skills</a> · <a href="#professional-experience">Experience</a> · <a href="docs/technical-roadmap.md">Roadmap</a>
 </p>
 
+<p align="center"><a href="https://ca.linkedin.com/in/ahmed-elsayed-54b54214b">LinkedIn</a> · <a href="docs/project-catalog.md">Technical portfolio</a></p>
+
 ## About me
 
 I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity. I combine first-level technical support and incident coordination in a business-critical environment with hands-on Windows, Linux, SQL Server and network administration labs.
