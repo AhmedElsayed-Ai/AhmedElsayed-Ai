@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <strong>Operations leadership meets hands-on IT infrastructure.</strong><br>
+  <strong>Technical Troubleshooting · Application Support · IT Infrastructure &amp; Cybersecurity</strong><br>
   Theatre Manager at Cineplex Entertainment · IT Infrastructure, Cloud & Cybersecurity student at triOS College
 </p>
 
 <p align="center">
+  <a href="#technical-troubleshooting--problem-solving">Troubleshooting</a> &nbsp;·&nbsp;
   <a href="#featured-technical-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#technical-toolkit">Technical Skills</a> &nbsp;·&nbsp;
   <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
@@ -21,6 +22,36 @@
 ![Portfolio evidence: 3 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
+
+## Technical troubleshooting & problem solving
+
+**My core focus: diagnose the cause, restore the required service, verify the outcome and document the evidence.**
+
+The following cases demonstrate troubleshooting in academic lab environments. My professional experience complements these cases through first-level operational support and escalation in a business-critical cinema environment.
+
+| Problem encountered | Investigation and action | Verified or reported outcome |
+| --- | --- | --- |
+| Wazuh dashboard unavailable; indexer startup failure | Investigated service dependencies, startup logs and index corruption; preserved previous index data; recovered indexer startup and security initialization | Dashboard access reported restored; two Windows agents observed Active. Historical event-data recovery was not verified. |
+| Zeek command unavailable on Fedora | Investigated the installed monitoring environment and used the systemd-managed Zeek service | Service documented active/enabled; full log analysis not independently verified. |
+| Apache HTTP TRACE exposure | Reviewed web-server configuration, disabled TRACE, checked configuration and repeated HTTP and scanner validation | HTTP 405 observed; original TRACE finding absent in retest. |
+| Wazuh enrollment exposure | Distinguished enrollment from agent transport, disabled unnecessary enrollment and checked service reachability and agent state | Enrollment port closed; agent transport remained reachable; original finding absent in retest. |
+| Conflicting OpenVAS report summaries | Examined report filters, severity and detection confidence instead of treating a filtered summary as proof of security | Identified remaining findings and documented validation limits. |
+
+**Database troubleshooting and recovery practice:** the SQL Server lab includes service and performance monitoring, backup/restore test scripts, integrity checks and alert configuration. The available evidence establishes the configuration and scripts, not successful execution of every recovery or alert scenario.
+
+### Troubleshooting workflow
+
+```mermaid
+flowchart TD
+    A["Identify symptom and business impact"] --> B["Collect logs, configuration and service status"]
+    B --> C["Isolate the affected component or dependency"]
+    C --> D["Protect data and plan a controlled change"]
+    D --> E["Implement correction"]
+    E --> F["Verify functionality and retest"]
+    F --> G["Document outcome, limitations and escalation"]
+```
+
+**Read the evidence:** [Wazuh service recovery](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab#phase-2--dashboard-and-indexer-failure-investigation) · [Windows and Linux remediation](https://github.com/AhmedElsayed-Ai/Enterprise-Cybersecurity-Assessment-Lab/blob/main/docs/technical-implementation.md) · [SQL Server recovery and monitoring evidence](https://github.com/AhmedElsayed-Ai/SQL-Server-Administration-Lab/blob/main/docs/evidence-overview.md)
 
 ## Featured technical projects
 
@@ -91,6 +122,8 @@ Historical event-data recovery, continuous alert ingestion and production SOC in
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab)** · [Recovery and hardening case study](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/docs/technical-case-study.md)
 
+**Execution evidence:** [Original agent connectivity screenshot](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/screenshots/wazuh_enrollment_closed_and_agents_active.png)
+
 ## About me
 
 I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
@@ -116,19 +149,6 @@ I approach technical work as a lifecycle: understand the system, establish a bas
 | Monitoring | Wazuh, Zeek, endpoint agent administration and service health checks |
 | Scripting | PowerShell, Bash, T-SQL, Linux configuration and systemd |
 | IT service support | First-level troubleshooting, incident documentation, escalation, prioritization and communication |
-
-## How I approach technical problems
-
-```mermaid
-flowchart LR
-    A["Inventory & baseline"] --> B["Diagnose"]
-    B --> C["Implement controlled change"]
-    C --> D["Verify & retest"]
-    D --> E["Document results"]
-    E --> F["Track remaining work"]
-```
-
-This approach connects my operational management experience with my technical project work: understand the impact, investigate dependencies, protect existing data, communicate progress and validate the outcome before calling a problem resolved.
 
 ## Professional experience
 
@@ -159,8 +179,6 @@ This approach connects my operational management experience with my technical pr
 ## Portfolio standards
 
 My public projects use student-controlled lab environments and simulated training data where applicable. Each case study distinguishes documented execution, reconstructed verification aids and recommendations. Reports, screenshots, configuration excerpts and scripts are provided with evidence limitations rather than inflated claims of production experience.
-
-**Execution evidence:** [Original agent connectivity screenshot](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/screenshots/wazuh_enrollment_closed_and_agents_active.png)
 
 ---
 
