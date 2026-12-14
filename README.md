@@ -19,7 +19,7 @@
 
 ## Portfolio at a glance
 
-![Portfolio evidence: 7 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+![Portfolio evidence: 8 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
@@ -63,7 +63,7 @@ flowchart TD
 
 ## Featured technical projects
 
-Seven documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+Eight documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
 
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
@@ -185,6 +185,20 @@ An academic campus network change proposal based on requirements for 500 PCs, 75
 **Troubleshooting focus:** enterprise authentication, client addressing, wireless interference, roaming and voice quality, guest isolation, AP power and availability. The runbook is a proposed validation plan; no installation, survey results or realized savings are claimed.
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design)** · [Troubleshooting and acceptance plan](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design/blob/main/docs/troubleshooting-and-acceptance.md) · [Budget estimate](https://github.com/AhmedElsayed-Ai/Enterprise-Wireless-Infrastructure-Design/blob/main/evidence/budget-estimate-cad.csv)
+
+---
+
+### 08 — Cybersecurity Risk Assessment | Business Impact & Prioritization
+
+[![Cybersecurity risk assessment — four systems and two scoring factors](./assets/project-risk-assessment.svg)](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment)
+
+**Risk Assessment · Business Impact · Likelihood · Risk Register · Python**
+
+An academic case study based on a March 12, 2026 memo. It applies a simplified cost × likelihood model to four systems, ranking the DMZ web server (63), internal file server (45), spam filter firewall (32) and internal print server (6). These are subjective scores, not measured breach probabilities.
+
+**Portfolio extension:** a visual risk matrix, structured CSV, Python scoring utility and proposed treatment and validation plan. No control implementation or actual risk reduction is claimed.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment)** · [Risk matrix](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment/blob/main/assets/risk-matrix.svg) · [Risk treatment plan](https://github.com/AhmedElsayed-Ai/Cybersecurity-Risk-Assessment/blob/main/docs/risk-treatment-and-validation.md)
 
 ## About me
 
