@@ -19,7 +19,7 @@
 
 ## Portfolio at a glance
 
-![Portfolio evidence: 4 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+![Portfolio evidence: 5 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
@@ -39,6 +39,8 @@ The following cases demonstrate troubleshooting in academic lab environments. My
 
 **Windows infrastructure troubleshooting:** [Windows Server case study](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab) documents WINS communication failures and gaps in WSUS synchronization evidence, with a proposed diagnostic runbook; resolution is not claimed.
 
+**Endpoint support:** [Windows endpoint case study](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support) documents applied user/computer policies, access controls and disabled DC firewall profiles, with seven proposed diagnostic scenarios and acceptance tests.
+
 **Database troubleshooting and recovery practice:** the SQL Server lab includes service and performance monitoring, backup/restore test scripts, integrity checks and alert configuration. The available evidence establishes the configuration and scripts, not successful execution of every recovery or alert scenario.
 
 ### Troubleshooting workflow
@@ -57,7 +59,7 @@ flowchart TD
 
 ## Featured technical projects
 
-Four documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+Five documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
 
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
@@ -138,6 +140,20 @@ An integrated two-server academic infrastructure lab covering identity, network 
 
 **[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab/blob/main/docs/troubleshooting-runbook.md) · [Evidence inventory](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab/blob/main/docs/evidence-inventory.md)
 
+---
+
+### 05 — Windows Endpoint Administration | IT Support
+
+[![Windows Endpoint and IT Support — 18 reports and seven proposed diagnostic scenarios](./assets/project-windows-endpoint.svg)](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support)
+
+**Active Directory · Group Policy · DNS · DHCP · WDS · SMB · NTFS · EFS · Firewall · WinRM**
+
+A May 2026 domain controller and workstation lab. Original reports document applied user/computer policies, Marketing Lockdown, share and NTFS permissions, an EFS-encrypted file, one restore point, 625 firewall rule records and a WS-Management identity response.
+
+**Troubleshooting focus:** DNS and domain policy, effective permissions, disabled DC firewall profiles, remote management, recovery readiness and PXE deployment. Seven diagnostic scenarios are proposed from observed evidence, not resolved ticket claims.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/troubleshooting-runbook.md) · [Evidence inventory](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/evidence-inventory.md)
+
 ## About me
 
 I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
@@ -186,7 +202,8 @@ I approach technical work as a lifecycle: understand the system, establish a bas
 | Focus | Status |
 | --- | --- |
 | Windows Server / Active Directory | Published academic infrastructure case study; live validation remains outstanding |
-| IT Help Desk & Network Infrastructure | Further academic project documentation planned |
+| IT Help Desk | Published endpoint administration case study; live acceptance tests outstanding |
+| Network Infrastructure | Further academic project documentation planned |
 | Genetec Security Center | Planned independent learning; no hands-on experience claimed |
 | PowerShell automation, cloud and endpoint administration | Ongoing professional development |
 
