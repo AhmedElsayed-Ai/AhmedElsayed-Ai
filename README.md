@@ -19,7 +19,7 @@
 
 ## Portfolio at a glance
 
-![Portfolio evidence: 3 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
+![Portfolio evidence: 4 published case studies, 5 cybersecurity lab virtual machines, 11 distinct PDF reports and 21 configured SQL Server alerts](./assets/portfolio-evidence.svg)
 
 These figures describe documented academic lab work. The Wazuh case study is part of the enterprise cybersecurity lab; overlapping reports and virtual machines are not counted twice.
 
@@ -36,6 +36,8 @@ The following cases demonstrate troubleshooting in academic lab environments. My
 | Apache HTTP TRACE exposure | Reviewed web-server configuration, disabled TRACE, checked configuration and repeated HTTP and scanner validation | HTTP 405 observed; original TRACE finding absent in retest. |
 | Wazuh enrollment exposure | Distinguished enrollment from agent transport, disabled unnecessary enrollment and checked service reachability and agent state | Enrollment port closed; agent transport remained reachable; original finding absent in retest. |
 | Conflicting OpenVAS report summaries | Examined report filters, severity and detection confidence instead of treating a filtered summary as proof of security | Identified remaining findings and documented validation limits. |
+
+**Windows infrastructure troubleshooting:** [Windows Server case study](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab) documents WINS communication failures and gaps in WSUS synchronization evidence, with a proposed diagnostic runbook; resolution is not claimed.
 
 **Database troubleshooting and recovery practice:** the SQL Server lab includes service and performance monitoring, backup/restore test scripts, integrity checks and alert configuration. The available evidence establishes the configuration and scripts, not successful execution of every recovery or alert scenario.
 
@@ -55,7 +57,7 @@ flowchart TD
 
 ## Featured technical projects
 
-Three documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
+Four documented academic case studies. Select a project cover to explore the full architecture, implementation, troubleshooting, evidence and results.
 
 ### 01 — SQL Server 2025 | Database Infrastructure & Monitoring
 
@@ -124,6 +126,18 @@ Historical event-data recovery, continuous alert ingestion and production SOC in
 
 **Execution evidence:** [Original agent connectivity screenshot](https://github.com/AhmedElsayed-Ai/Wazuh-SIEM-Security-Monitoring-Lab/blob/main/screenshots/wazuh_enrollment_closed_and_agents_active.png)
 
+### 04 — Enterprise Windows Server | Active Directory & IT Operations
+
+[![Windows Server 2022 — two servers, 50/50 DHCP load balance](./assets/project-windows-server.svg)](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab)
+
+**Windows Server 2022 · AD DS · GPO · DNS · DHCP · DFS · AD CS · VPN · WDS · iSCSI · WSUS**
+
+An integrated two-server academic infrastructure lab covering identity, network services, deployment and storage. Original reports document 14 OU entries, two active DHCP scopes, one 50/50 failover relationship in Normal state, four WDS install images, three issued certificates and a connected iSCSI volume.
+
+**Troubleshooting focus:** WINS communication failures, incomplete WSUS synchronization evidence, DHCP failover validation, DFS replication, storage optimization and deployment acceptance. The runbook distinguishes observed issues and proposed checks from completed fixes.
+
+**[Explore full project →](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab)** · [Troubleshooting runbook](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab/blob/main/docs/troubleshooting-runbook.md) · [Evidence inventory](https://github.com/AhmedElsayed-Ai/Enterprise-Windows-Server-Infrastructure-Lab/blob/main/docs/evidence-inventory.md)
+
 ## About me
 
 I am a Theatre Manager at Cineplex Entertainment and an Information Technology Professional diploma student at triOS College, specializing in infrastructure, cloud and cybersecurity.
@@ -171,7 +185,7 @@ I approach technical work as a lifecycle: understand the system, establish a bas
 
 | Focus | Status |
 | --- | --- |
-| Windows Server / Active Directory | Further academic project documentation planned |
+| Windows Server / Active Directory | Published academic infrastructure case study; live validation remains outstanding |
 | IT Help Desk & Network Infrastructure | Further academic project documentation planned |
 | Genetec Security Center | Planned independent learning; no hands-on experience claimed |
 | PowerShell automation, cloud and endpoint administration | Ongoing professional development |
