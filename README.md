@@ -40,6 +40,8 @@ These are documented academic lab cases, not production incident-resolution clai
 
 - [DNS and TCP connectivity troubleshooting — PowerShell utility and guide](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/dns-tcp-troubleshooting.md): AI-assisted diagnostic reference, with Windows runtime validation pending.
 
+[Read-only PowerShell IT support toolkit](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/it-support-toolkit.md) — connectivity, disk space and service-status diagnostics, with usage and proposed validation checks.
+
 ## Featured projects
 
 Six selected case studies most relevant to application support, systems administration and troubleshooting. Each links directly to the repository and its technical evidence.
