@@ -7,6 +7,8 @@
 </p>
 
 <p align="center"><a href="https://ca.linkedin.com/in/ahmed-elsayed-54b54214b">LinkedIn</a> · <a href="docs/project-catalog.md">Technical portfolio</a></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=AhmedElsayed-Ai&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"></p>
+
 
 ## About me
 
