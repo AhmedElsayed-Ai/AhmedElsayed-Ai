@@ -36,6 +36,10 @@ My approach is to identify the symptom and impact, collect evidence, isolate dep
 
 These are documented academic lab cases, not production incident-resolution claims.
 
+## Practical IT support resources
+
+- [DNS and TCP connectivity troubleshooting — PowerShell utility and guide](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/dns-tcp-troubleshooting.md): AI-assisted diagnostic reference, with Windows runtime validation pending.
+
 ## Featured projects
 
 Six selected case studies most relevant to application support, systems administration and troubleshooting. Each links directly to the repository and its technical evidence.
