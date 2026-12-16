@@ -42,6 +42,8 @@ These are documented academic lab cases, not production incident-resolution clai
 
 [Read-only PowerShell IT support toolkit](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/it-support-toolkit.md) — connectivity, disk space and service-status diagnostics, with usage and proposed validation checks.
 
+[Daily IT Troubleshooting Tips — Week 1](https://github.com/AhmedElsayed-Ai/Windows-Endpoint-Administration-IT-Support/blob/main/docs/daily-it-troubleshooting-tips.md) — DNS, Active Directory, networking, PowerShell and SIEM diagnostic lessons.
+
 ## Featured projects
 
 Six selected case studies most relevant to application support, systems administration and troubleshooting. Each links directly to the repository and its technical evidence.
