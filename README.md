@@ -8,7 +8,7 @@
   <a href="#technical-troubleshooting">Troubleshooting</a> · <a href="#featured-projects">Featured projects</a> · <a href="#technical-skills">Technical skills</a> · <a href="#professional-experience">Experience</a> · <a href="docs/technical-roadmap.md">Roadmap</a>
 </p>
 
-<p align="center"><a href="https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/"><strong>Ahmed Elsayed — Personal Website &amp; Technical Portfolio</strong></a></p>
+<p align="center"><a href="https://ahmedelsayed.ca/"><strong>Ahmed Elsayed — Personal Website &amp; Technical Portfolio</strong></a></p>
 
 <p align="center"><a href="https://ca.linkedin.com/in/ahmed-elsayed-54b54214b">LinkedIn</a> · <a href="docs/project-catalog.md">Technical portfolio</a></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AhmedElsayed-Ai&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"></p>
