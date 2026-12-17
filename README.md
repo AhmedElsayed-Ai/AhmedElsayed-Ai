@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://ahmedelsayed.ca/"><strong>Ahmed Elsayed — Personal Website &amp; Technical Portfolio</strong></a></p>
 
-<p align="center"><a href="https://ca.linkedin.com/in/ahmed-elsayed-54b54214b">LinkedIn</a> · <a href="docs/project-catalog.md">Technical portfolio</a></p>
+<p align="center"><a href="https://ca.linkedin.com/in/ahmed-elsayed-54b54214b">LinkedIn</a> · <a href="docs/project-catalog.md">Technical portfolio</a> · <a href="mailto:ahmed@ahmedelsayed.ca">ahmed@ahmedelsayed.ca</a></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AhmedElsayed-Ai&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"></p>
 
 
@@ -88,7 +88,7 @@ The reduction from 23 to 13 scanner findings is 43.5% fewer observed non-log fin
 
 ## Professional experience
 
-**Theatre Manager — Cineplex Entertainment · Greater Toronto Area · July 2024–Present**
+**Theatre Manager — Cineplex Entertainment · Greater Toronto Area · June 2024–Present**
 
 - Provide first-level technical support for workplace systems, Vista POS, ticketing, payment devices, printers and digital cinema equipment.
 - Document symptoms and troubleshooting steps, coordinate escalation with IT support and service vendors, and prioritize operational continuity.
